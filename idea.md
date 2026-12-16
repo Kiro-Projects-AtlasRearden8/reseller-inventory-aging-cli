@@ -1,0 +1,6 @@
+Problem: Resellers on eBay/Amazon struggle to track listing age, leading to stale inventory that ties up capital; for example, a seller might have 50 SKUs listed 90+ days with no sales, unaware they're losing visibility and cash flow.
+Who: Small-scale resellers (Thrift-to-Flip, side-hustlers) managing 50-500 SKUs from CSV exports, with beginner tech skills.
+Today: They manually export marketplace reports (slow, web-bound), sort dates in Excel (error-prone), or pay $50+/month for enterprise tools – too complex and expensive for beginners.
+Alternatives: eBay/Amazon Seller Central exports (manual, no automation) and Sellbrite/ChannelAdvisor ($50+/month, overkill for small sellers) – both lack local, free, beginner-friendly alerting and pricing suggestions.
+Why this wins: Free, offline CLI tool reading a single CSV, calculating listing age, highlighting stale SKUs (>30/60/90 days), suggesting 5%/10%/15% markdowns – all local, no API keys, with automated tests and markdown reports.
+VERDICT: BUILD
